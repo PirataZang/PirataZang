@@ -178,23 +178,6 @@ Bot de D&D 5e em português: dados com vantagem, 77 monstros, 319 feitiços, ger
 </tr>
 </table>
 
-### Sites com sistema dentro
-
-Seis demos completas no meu [portfólio](https://github.com/PirataZang/portfolio), feitas em Astro. Cada uma resolve um problema do nicho, além da vitrine. Clique para abrir no ar.
-
-<table>
-<tr>
-<td width="33%" align="center"><a href="https://www.igorfronza.dev.br/sites/marmoraria/"><img src="https://raw.githubusercontent.com/PirataZang/portfolio/main/public/demos/marmoraria.webp" alt="Demo Marmoraria" width="100%" /></a><br /><b>Marmoraria</b><br /><sub>comparador de acabamentos e orçamento</sub></td>
-<td width="33%" align="center"><a href="https://www.igorfronza.dev.br/sites/arquitetura/"><img src="https://raw.githubusercontent.com/PirataZang/portfolio/main/public/demos/arquitetura.webp" alt="Demo PRUMO" width="100%" /></a><br /><b>PRUMO</b><br /><sub>planta interativa e cena guiada por scroll</sub></td>
-<td width="33%" align="center"><a href="https://www.igorfronza.dev.br/sites/pulse/"><img src="https://raw.githubusercontent.com/PirataZang/portfolio/main/public/demos/pulse.webp" alt="Demo PULSE" width="100%" /></a><br /><b>PULSE</b><br /><sub>carrinho, compra simulada e ingresso com QR</sub></td>
-</tr>
-<tr>
-<td align="center"><a href="https://www.igorfronza.dev.br/sites/imobiliaria/"><img src="https://raw.githubusercontent.com/PirataZang/portfolio/main/public/demos/imobiliaria.webp" alt="Demo Meridiano Imóveis" width="100%" /></a><br /><b>Meridiano Imóveis</b><br /><sub>ilustrações geradas no build, sem foto</sub></td>
-<td align="center"><a href="https://www.igorfronza.dev.br/sites/barbearia/"><img src="https://raw.githubusercontent.com/PirataZang/portfolio/main/public/demos/barbearia.webp" alt="Demo Daniel's" width="100%" /></a><br /><b>Daniel's</b><br /><sub>agendamento em um toque</sub></td>
-<td align="center"><a href="https://www.igorfronza.dev.br/sites/alpine-refresh/"><img src="https://raw.githubusercontent.com/PirataZang/portfolio/main/public/demos/alpine-refresh.webp" alt="Demo Alpine Refresh" width="100%" /></a><br /><b>Alpine Refresh</b><br /><sub>narrativa por scroll com parallax em camadas</sub></td>
-</tr>
-</table>
-
 ### Outros repositórios
 
 | Projeto | Stack | O que é |
